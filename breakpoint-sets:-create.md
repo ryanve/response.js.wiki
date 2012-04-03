@@ -1,3 +1,5 @@
+Breakpoint sets can be created using `Response.create(options)` where `options` is an object (or array or objects) specifying options for the set(s).  `Response.create(options)` can be called directly in JavaScript or implicitly by placing JSON in a data attribute on your `<body>` tag. Either way, each `options` object represents a breakpoint set. An array of objects allows you to create multiple sets at once. The advantage to using JSON is that is does not require any additional JavaScript to implement and is slightly easier to maintain. (Tip: you can validate JSON [here](http://jsonlint.com).)
+
 ### props
 
 Built-in props are: `"width"`|`"height"`|`"device-width"`|`"device-height"`|`"device-pixel-ratio"`
@@ -19,9 +21,6 @@ If the `breakpoints` option is not specified, these defaults are used:
 Prefix defaults were added in [0.3.1](https://github.com/ryanve/response.js/blob/master/CHANGELOG.md). The default prefix for a set is based on its `prop`. For example if the prop was `device-width` then the prefix would default to `device-width-` and attributes of the form `data-device-width-320` would be created. If a custom prefix is specified, it will override the this default. In order to back support HTML you may have already written, you can specify multiple prefixes in a space-separated string. These essentially become aliases.
 
 ### example setups
-
-Breakpoint sets can be created using `Response.create(options)` where `options` is an object (or array or objects) specifying options for the set(s).  `Response.create(options)` can be called directly in JavaScript or implicitly by placing JSON in a data attribute on your `<body>` tag. Either way, each `options` object represents a breakpoint set. An array of objects allows you to create multiple sets at once. The advantage to using JSON is that is does not require any additional JavaScript to implement and is slightly easier to maintain. (Tip: you can validate JSON [here](http://jsonlint.com).) The examples below show both techniques. 
-
 #### example 1
 create `data-min-width-0`, `data-min-width-320`, `data-min-width-481` ... :
 
