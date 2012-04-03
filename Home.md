@@ -10,7 +10,7 @@
 
 ## Wiki
 
-[breakpoint sets: create](https://github.com/ryanve/response.js/wiki/breakpoint-sets:-create)
+[how to create breakpoint sets](https://github.com/ryanve/response.js/wiki/how-to-create-breakpoint-sets)
 
 ## Labs
 
