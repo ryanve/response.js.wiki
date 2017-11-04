@@ -1,17 +1,17 @@
-- Browse [releases](../../releases)
-- Compare [release tags](../../tags) like [0.8.0...0.9.0](../../compare/0.8.0...0.9.0)
+- Browse [releases](https://github.com/ryanve/response.js/releases)
+- Compare releases like [0.8.0...0.9.0](https://github.com/ryanve/response.js/compare/0.8.0...0.9.0)
 
-## 0.9.0
-- [Deprecate utils](../../issues/51)
+## [0.9.0](https://github.com/ryanve/response.js/releases/0.9.0)
+- [Deprecate utils](https://github.com/ryanve/response.js/issues/51)
 - [Remove `Response.bridge` and `.fn` method integration](../../issues/48)
 - [Unreference `matchMedia` and tentatively add `Response.mq`](../../commit/1994fb6b735cf32a8ef1ba7a855c5c2fba112816)
 
-## [0.8.0](../../releases/0.8.0)
+## [0.8.0](https://github.com/ryanve/response.js/releases/0.8.0)
 - Use [grunt](GruntFile.js) to lint and create builds
 - Remove deprecated [filters](../../tree/0.7.13#filters)
 - Remove deprecated [`.chain()`](../../commit/814713da826d47b38b7d6393ca366fe9a948df4d) method
 
-## [0.7.0](../../releases/0.7.0)
+## [0.7.0](https://github.com/ryanve/response.js/releases/0.7.0)
 - Added [elo](http://github.com/ryanve/elo) as a compatible framework. 
 - `Response.store` now has capability so [store from any attribute](http://www.youtube.com/watch?v=-VBoTq4sTWk).
 - `Response.merge` brings in all values except `undefined`.
@@ -20,10 +20,10 @@
 - Added typestring functionality to `Response.sift` (e.g. `Response.sift(arr, "string")` filters for `typeof` string only)
 - `Response.map` now delegates to native `[].map` when available and emulates it otherwise.
 
-## [0.6.1](../../releases/0.6.1)
+## [0.6.1](https://github.com/ryanve/response.js/releases/0.6.1)
 - Allow for empty breakpoints like `data-r961=""` to work as expected. ([See #12](../../issues/12))
 
-## [0.6.0](../../releases/0.6.0)
+## [0.6.0](https://github.com/ryanve/response.js/releases/0.6.0)
 - Added `Response.noConflict()`
 - Added support for [non-numeric custom breakpoints](../../issues/10#issuecomment-6439578).
 - Added `Response.bridge()`. `Response.chain()` is now an alias for `Response.bridge()`. Use `Response.bridge()`.
@@ -87,34 +87,34 @@ Aliasing is the recommended way to backsupport the separate prefixes previously 
   - The initial version of `Response.create` in 0.2.5 took string parameters. These were undocumented and now removed. `Response.create` now only accepts either an object or an array of them.
   - The internal `Response.decide` method was removed.
 
-## [0.2.9](../../releases/0.2.9)
-- [Fixed issue reading data-responsejs attribute](../../issues/3).
+## [0.2.9](https://github.com/ryanve/response.js/releases/0.2.9)
+- [Fixed issue reading data-responsejs attribute](https://github.com/ryanve/response.js/issues/3).
 - Added new boolean methods: 
   - `Response.wave` tests viewport `height` ranges (vertical equivalent to `Response.band`)
   - `Response.device.wave` tests `device-height` ranges 
   - `Response.device.band` tests `device-width` ranges 
 - Breakpoints can now be based on any of the properties. Recognized `.prop` values are: `'width'`, `'device-pixel-ratio'`, `'height'`, `'device-width'`, and `'device-height'`.
 
-## [0.2.8](../../releases/0.2.8)
+## [0.2.8](https://github.com/ryanve/response.js/releases/0.2.8)
 - Added local function for handling range comparison in preparation for new methods in 0.2.9.
 - `Response.decide` loop optimized.
-- Removed deprecated [Response.affix](../../issues/1) method.
+- Removed deprecated [Response.affix](https://github.com/ryanve/response.js/issues/1) method.
 
-## [0.2.7](../../releases/0.2.7)
+## [0.2.7](https://github.com/ryanve/response.js/releases/0.2.7)
 - Error handling was improved. Now, most of the public methods will throw an exception to the console if the args sent to them are incorrect. The exception says the name of the method that caused the problem and when possible the name of the arg preceded by an @ sign.
 - Resolve issue with sorting `device-pixel-ratio` [decimal values](http://stackoverflow.com/q/7907180/770127). `Response.target` was updated with the ability to target data keys containing decimal points. [They needed to be escaped.](https://github.com/jquery/sizzle/issues/76) `Response.create` now properly supports `device-pixel-ratio` based attributes.
 - `Response.dpr` was further optimized.
 
-## [0.2.6](../../releases/0.2.6)
+## [0.2.6](https://github.com/ryanve/response.js/releases/0.2.6)
 - The default attribute setups were eliminated in favor of letting devs choose their own setup options (breakpoints etc.) either via Response.create or by passing the custom setup options in a JSON object stored in a data attribute on the body tag. The latter method is preferrable because it requires no scripting.
 - The `Response.create` method was reworked to accomodate the ability to pass args via an object (or an array of objects) so that devs can better understand its use and so that it would be more efficient at creating multiple attribute sets (it now only triggers the ready event once). The original string args still work, but going forward, objects will be preferred.
 - Internal usage methods `.format`/`.send`/`.swap` were unexposed/localized.
 - `Response.mins` was **replaced** w/ `Response.mapBool` to be general and better suited as a method.
 - `Response.band` was optimized by eliminating the check for `.matchMedia`. Checking the `window` width always works.
 
-## [0.2.5](../../releases/0.2.5)
-- Moved default `Response.create()` lines outside the object. 
-- Created [GitHub repo](../../).
+## [0.2.5](https://github.com/ryanve/response.js/releases/0.2.5)
+- Moved default `Response.create()` lines outside the object.
+- Created [GitHub repo](https://github.com/ryanve/response.js).
     
 ## 0.2.4
 - Further streamlined code need to run `.dpr`
