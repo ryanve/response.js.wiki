@@ -3,13 +3,13 @@
 
 ## [0.9.0](https://github.com/ryanve/response.js/releases/0.9.0)
 - [Deprecate utils](https://github.com/ryanve/response.js/issues/51)
-- [Remove `Response.bridge` and `.fn` method integration](../../issues/48)
-- [Unreference `matchMedia` and tentatively add `Response.mq`](../../commit/1994fb6b735cf32a8ef1ba7a855c5c2fba112816)
+- [Remove `Response.bridge` and `.fn` method integration](https://github.com/ryanve/response.js/issues/48)
+- [Unreference `matchMedia` and tentatively add `Response.mq`](https://github.com/ryanve/response.js/commit/1994fb6b735cf32a8ef1ba7a855c5c2fba112816)
 
 ## [0.8.0](https://github.com/ryanve/response.js/releases/0.8.0)
 - Use [grunt](GruntFile.js) to lint and create builds
-- Remove deprecated [filters](../../tree/0.7.13#filters)
-- Remove deprecated [`.chain()`](../../commit/814713da826d47b38b7d6393ca366fe9a948df4d) method
+- Remove deprecated [filters](https://github.com/ryanve/response.js/tree/0.7.13#filters)
+- Remove deprecated [`.chain()`](https://github.com/ryanve/response.js/commit/814713da826d47b38b7d6393ca366fe9a948df4d) method
 
 ## [0.7.0](https://github.com/ryanve/response.js/releases/0.7.0)
 - Added [elo](http://github.com/ryanve/elo) as a compatible framework. 
@@ -21,46 +21,46 @@
 - `Response.map` now delegates to native `[].map` when available and emulates it otherwise.
 
 ## [0.6.1](https://github.com/ryanve/response.js/releases/0.6.1)
-- Allow for empty breakpoints like `data-r961=""` to work as expected. ([See #12](../../issues/12))
+- Allow for empty breakpoints like `data-r961=""` to work as expected. ([See #12](https://github.com/ryanve/response.js/issues/12))
 
 ## [0.6.0](https://github.com/ryanve/response.js/releases/0.6.0)
 - Added `Response.noConflict()`
-- Added support for [non-numeric custom breakpoints](../../issues/10#issuecomment-6439578).
+- Added support for [non-numeric custom breakpoints](https://github.com/ryanve/response.js/issues/10#issuecomment-6439578).
 - Added `Response.bridge()`. `Response.chain()` is now an alias for `Response.bridge()`. Use `Response.bridge()`.
-- Removed [deprecated](../../issues/6) `.overflowX()`/`.overflowY()` methods.
-- Reorganized closure to better accomodate [module loaders](../../pull/9).
+- Removed [deprecated](https://github.com/ryanve/response.js/issues/6) `.overflowX()`/`.overflowY()` methods.
+- Reorganized closure to better accomodate [module loaders](https://github.com/ryanve/response.js/pull/9).
 
-## [0.5.3](../../releases/0.5.3)
+## [0.5.3](https://github.com/ryanve/response.js/releases/0.5.3)
 - Fixed incorrect comparison operator in `Response.render()`
 
-## [0.5.2](../../releases/0.5.2)
+## [0.5.2](https://github.com/ryanve/response.js/releases/0.5.2)
 - minor optimizations
 
-## [0.5.1](../../releases/0.5.1)
+## [0.5.1](https://github.com/ryanve/response.js/releases/0.5.1)
 - `Response.addTest()` now can be chained like `Response.addTest().addTest().addTest()` 
 - CSS: For styling purposes `.responsejs` now gets added to the `html` tag when Response has been successfully loaded. `.no-responsejs` is removed if it is present.
 
-## [0.5.0](../../releases/0.5.0)
+## [0.5.0](https://github.com/ryanve/response.js/releases/0.5.0)
 - [Jeesh](https://www.npmjs.org/package/jeesh) compatibility added. 0.5.0 requires either jQuery, Zepto, **or** Jeesh.
-- [Consistency](../../issues/4): The 4 device dimension getters were converted from properties to methods in order to be [consistent](../../issues/4) with the rest of the dimensions API. They now must be called with parenthesis, e.g. `Response.deviceW()`
-- [Events](../../tree/0.5.0#events): `.ready`, `.resize`, and `.crossover` event methods were added to the API.
-- [Extending](../../tree/0.5.0#extending): Added ability to add custom props/tests via `Response.addTest(prop, testFn)`
+- [Consistency](https://github.com/ryanve/response.js/issues/4): The 4 device dimension getters were converted from properties to methods in order to be [consistent](https://github.com/ryanve/response.js/issues/4) with the rest of the dimensions API. They now must be called with parenthesis, e.g. `Response.deviceW()`
+- [Events](https://github.com/ryanve/response.js/tree/0.5.0#events): `.ready`, `.resize`, and `.crossover` event methods were added to the API.
+- [Extending](https://github.com/ryanve/response.js/tree/0.5.0#extending): Added ability to add custom props/tests via `Response.addTest(prop, testFn)`
 - Improved performance of `.inX`, `.inY`, and `.inViewport` methods.
 
-## [0.4.2](../../releases/0.4.2)
+## [0.4.2](https://github.com/ryanve/response.js/releases/0.4.2)
 - Fixed 2 important bugs: 
-  - [error @breakpoints from custom breakpoints handler](../../commit/64d3fd9b953809cbbe773769c76b1bcf488635cb)
-  - [escaping in special characters in selector strings](../../commit/82e8f5b148b6b411438014dbd5b638625d9d73b7)
+  - [error @breakpoints from custom breakpoints handler](https://github.com/ryanve/response.js/commit/64d3fd9b953809cbbe773769c76b1bcf488635cb)
+  - [escaping in special characters in selector strings](https://github.com/ryanve/response.js/commit/82e8f5b148b6b411438014dbd5b638625d9d73b7)
 
-## [0.4.1](../../releases/0.4.1)
-- Minor [tweak](../../commit/c06f9c9c7275ef1d154613fe33ed95146d174558) improves performance of the `.overflowX` and `.overflowY` methods.
+## [0.4.1](https://github.com/ryanve/response.js/releases/0.4.1)
+- Minor [tweak](https://github.com/ryanve/response.js/commit/c06f9c9c7275ef1d154613fe33ed95146d174558) improves performance of the `.overflowX` and `.overflowY` methods.
 
-## [0.4.0](../../releases/0.4.0)
+## [0.4.0](https://github.com/ryanve/response.js/releases/0.4.0)
  
 - **Methods**: The string utilities camelize and datatize (both part of the dataset API) were added to the public API. The optimized iterators introduced in 0.3.0 were also added to the public API. (See map/each/sift/affix in the [readme](README.md))
 - **Lazyloading**: The lazyloading module introduced in 0.3.0 is now fully available as on opt-in feature for sets. In `Response.create` options objects devs can specify `lazy: true` (or `"lazy": true` in the JSON setup). 
 
-## [0.3.1](../../releases/0.3.1)
+## [0.3.1](https://github.com/ryanve/response.js/releases/0.3.1)
 **Aliased prefixes**: Version 0.3.1 makes it possible to alias multiple prefixes in a space-separated string. Aliasing multiple prefixes has much better performance than creating two sets for the same prop, but the latter is also supported for back compatibility. Since 0.3.1, if the prefix param is omitted it will default to "min-[prop]-" For example if the prop is `"width"` then the prefix would default to `"min-width-"` which would create functionality for `data-min-width-0`, `data-min-width-320`, etc. based on the breakpoints. 
 
 Aliasing is the recommended way to backsupport the separate prefixes previously needed for separate modes while still gaining the performance benefit of the mode autodetection It also gives devs greater flexibility in naming their prefixes because the prefix name can be changed without breaking existing code. Alias prefixes can be used interchangably. For HTML readablity, future docs will recommend the default prefixing. A JSON setup that supports the default, "r", and "src" prefixes would look like this:
@@ -71,9 +71,9 @@ Aliasing is the recommended way to backsupport the separate prefixes previously 
 }'>
 ```
 
-## [0.3.0](../../releases/0.3.0)
+## [0.3.0](https://github.com/ryanve/response.js/releases/0.3.0)
 - [Zepto](https://github.com/madrobby/zepto): Response is now fully compatible with [Zepto](https://github.com/madrobby/zepto). To do this, functions that relied on jQuery methods lacking Zepto equivalents such as [$.grep](http://api.jquery.com/jQuery.grep/) / [$.parseJSON](http://api.jquery.com/jQuery.parseJSON/) / [$.data](http://api.jquery.com/jQuery.data/) needed to be converted. Our code now mostly uses native methods to accomplish these tasks. This has a two-fold effect: the underlying code now is a bit longer but it *runs* way faster—win.
-- [HTML5 dataset](../../tree/0.3.0#html5-dataset): In adapting more methods into native code `Response.dataset` was born. Using syntax just like [jQuery.data](http://api.jquery.com/jQuery.data/), `Response.dataset(elem, key, value)` provides a blazing fast cross-browser implementation of the native dataset API and this is now used for all data attribute storage and access within Response. (See examples in the [readme](README.md).)
+- [HTML5 dataset](https://github.com/ryanve/response.js/tree/0.3.0#html5-dataset): In adapting more methods into native code `Response.dataset` was born. Using syntax just like [jQuery.data](http://api.jquery.com/jQuery.data/), `Response.dataset(elem, key, value)` provides a blazing fast cross-browser implementation of the native dataset API and this is now used for all data attribute storage and access within Response. (See examples in the [readme](README.md).)
 - [Mode autodetection](https://twitter.com/#!/ResponseJS/status/158784160754966529): In previous versions it was necessary to specify either `"markup"` or `"src"` `.mode` when calling Response.create. In 0.3+ the appropriate mode is autodetected according to [elements that support](http://dev.w3.org/html5/spec-author-view/index.html#attributes-1) `[src]`. The `.mode` is now ignored in favor of autodetection. This means that only one set is needed for each `.prop` where in prior versions 2 were needed.
   - `img`|`input`|`source`|`embed`|`track` always behave in src mode.
   - `iframe`|`audio`|`video` behave in src mode *only* if a `src` attribute is present.
@@ -81,7 +81,7 @@ Aliasing is the recommended way to backsupport the separate prefixes previously 
 - <b>OO</b>: The code that powers the attribute sets now employs an object-based approach. Using prototypal/differential inheritance, attribute sets now inherit from an internal base object called `Elemset`. Each individual element within the set also inherits from the same object. Whoa—slick. This makes the code that powers the sets easier to maintain and at the same time improves their efficiency.
 - <b>Lazyloading</b>: Attribute sets are now capable of lazyloading. In 0.3.0 this feature is at an experimental phase and is only rolled out for Webkit browsers—where the JavaScript engine is lightning fast. The effect of this is that content stored in Response data attributes is not loaded until it is near the active viewport. This has potential for enormous performance savings. In creating this feature, three area-based methods were introduced: [inX/inY/inViewport](README.md).
 - <b>Chainable</b> forms of Response's dataset, deletes, inX, inY, inViewport methods are optionally available. Calling `Response.chain()` exposes them to `$.fn` and makes them available in the jQuery chain.
-- [Dimensions methods](../../tree/0.3.0#dimensions) were added to the API.
+- [Dimensions methods](https://github.com/ryanve/response.js/tree/0.3.0#dimensions) were added to the API.
 - <b>Local iterators</b>: Response now mainly uses local functions for iteration.
 - **Removed features**:
   - The initial version of `Response.create` in 0.2.5 took string parameters. These were undocumented and now removed. `Response.create` now only accepts either an object or an array of them.
