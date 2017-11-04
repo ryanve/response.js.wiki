@@ -1,5 +1,5 @@
-- Browse/download the [current](./) or [previous versions](../../releases).
-- Compare [version tags](../../tags) like [0.8.0...0.9.0](../../compare/0.8.0...0.9.0)
+- Browse [releases](../../releases)
+- Compare [release tags](../../tags) like [0.8.0...0.9.0](../../compare/0.8.0...0.9.0)
 
 ## 0.9.0
 - [Deprecate utils](../../issues/51)
