@@ -1,4 +1,3 @@
-# Changelog
 - Browse/download the [current](./) or [previous versions](../../releases).
 - Compare [version tags](../../tags) like [0.8.0...0.9.0](../../compare/0.8.0...0.9.0)
 
