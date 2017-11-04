@@ -1,4 +1,4 @@
 - [README](../blob/master/README.md)
-- [Changelog](../Changelog)
+- [Changelog](./Changelog)
 - [responsejs.com](http://responsejs.com)/[test](http://responsejs.com/test/)
-- [How to create breakpoint sets](../how-to-create-breakpoint-sets)
+- [How to create breakpoint sets](./how-to-create-breakpoint-sets)
